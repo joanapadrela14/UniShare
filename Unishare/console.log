@@ -1,0 +1,7 @@
+
+function enrollInCourse(courseId, courseName) {
+    if (confirm('Deseja inscrever-se no curso "' + courseName + '"?')) {
+        // Temporariamente, use um redirecionamento simples
+        window.location.href = '/unishare/aluno/inscrever.php?curso=' + courseId;
+    }
+}
